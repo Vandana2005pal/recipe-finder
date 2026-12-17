@@ -11,7 +11,7 @@ A React-based recipe finder application that uses TheMealDB API to search for re
 - Responsive design for smaller screens
 - Loading and error states
 - Empty search validation
-- Reusable React components
+
 
 ## Tech Stack
 
@@ -110,10 +110,3 @@ I tested the error-handling functionality by temporarily using an invalid API UR
 
 The application handled API failure without crashing and successfully displayed recipes again after the correct API URL was restored.
 
-## Live Demo
-
-[Add your deployed link here]
-
-## GitHub Repository
-
-[Add your GitHub repository link here]
